@@ -4,7 +4,7 @@ PB="$(cd "$(dirname "$0")/../.." && pwd)"
 ROOT="$(cd "$PB/../.." && pwd)"
 VERSION="$(cat "$PB/VERSION")"
 OUT="$PB/windows/install_fonts_standalone"
-SIGNDIR="/app/data/OSSLSIGNCODE"
+SIGNDIR="/app/data/Signing_Keys/OSSLSIGNCODE"
 BUILD="$(mktemp -d)"
 trap 'rm -rf "$BUILD"' EXIT
 mkdir -p "$BUILD/fonts"
