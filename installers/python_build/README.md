@@ -1,6 +1,6 @@
 # TardiSHA Installers
 
-Final preserved installer line: **26.18.47.65**
+Final preserved installer line: **26.18.47.78**
 
 Installer contact: **witchofalways@gmail.com**
 
@@ -10,15 +10,16 @@ All platform builds use the finalized runtime in `TardiSHA/ChatGPT_Plans_and_Scr
 
 - `linux_ubuntu/dist/` — Python wheel/source release and direct Ubuntu/Debian `.deb`
 - `linux_ubuntu/launchpad/` — Launchpad source-package set
-- `windows/26.18.47.65/` — Windows x64 NSIS installer
-- `mac/26.18.47.65/` — macOS universal installer package
+- `windows/26.18.47.78/` — Windows x64 NSIS installer
+  - Build verified; code signing pending. The previous Windows installer is retained until the new package is signed.
+- `mac/26.18.47.78/` — macOS universal installer package
 
 ## Ubuntu
 
 Install the direct package:
 
 ```sh
-sudo apt install ./linux_ubuntu/dist/tardisha_26.18.47.65-1_amd64.deb
+sudo apt install ./linux_ubuntu/dist/tardisha_26.18.47.78-1_amd64.deb
 ```
 
 Remove it:
