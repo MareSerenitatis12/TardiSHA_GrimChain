@@ -1,25 +1,25 @@
 # TardiSHA Installers
 
-Final preserved installer line: **26.18.47.78**
+Current installer line: **26.18.47.91**
 
 Installer contact: **witchofalways@gmail.com**
 
-All platform builds use the finalized runtime in `TardiSHA/ChatGPT_Plans_and_Scripts/TardiSHA/`. The preservation notebook remains the authority and installer builds do not modify it.
+All platform builds package the runtime in `TardiSHA/`. The preservation notebook `TardiSHA_IPYNB/TardiSHA_LIVE_STACK.ipynb` is synchronized with the current `TardiSHA/living_alphabet.py`, including the three space-free directional compound entries.
 
 ## Platform artifacts
 
 - `linux_ubuntu/dist/` — Python wheel/source release and direct Ubuntu/Debian `.deb`
 - `linux_ubuntu/launchpad/` — Launchpad source-package set
-- `windows/26.18.47.78/` — Windows x64 NSIS installer
-  - Build verified; code signing pending. The previous Windows installer is retained until the new package is signed.
-- `mac/26.18.47.78/` — macOS universal installer package
+- `windows/26.18.47.91/` — Windows x64 NSIS installer
+  - Build completed and signed using the configured installer signing certificate.
+- `mac/26.18.47.91/` — macOS universal installer package
 
 ## Ubuntu
 
 Install the direct package:
 
 ```sh
-sudo apt install ./linux_ubuntu/dist/tardisha_26.18.47.78-1_amd64.deb
+sudo apt install ./linux_ubuntu/dist/tardisha_26.18.47.91-1_amd64.deb
 ```
 
 Remove it:
@@ -28,13 +28,13 @@ Remove it:
 sudo apt remove tardisha
 ```
 
-The Ubuntu package installs the TardiSHA font corpus directly at `/usr/local/share/fonts/tardisha/` and refreshes the fontconfig cache after installation. No compatibility symlink is created.
+The Ubuntu package preserves the TardiSHA font corpus under `/usr/share/tardisha/font-bundle/` for packaging. It does not install a duplicate copy into `/usr/local/share/fonts/` or modify the existing system font directories.
 
-On removal the package removes the TardiSHA font directory and compatibility symlink, then refreshes the fontconfig cache before finishing.
+On removal, Debian removes its package-owned font bundle; the system font directories remain untouched.
 
 ## Preservation contract
 
-The installer line preserves the exact TardiSHA runtime and the exact 38-font runtime corpus. Windows retains its Windows Fonts behavior. macOS retains its `/Library/Fonts/` behavior.
+The installer line packages the current TardiSHA runtime and preserves the existing font corpus. Windows retains its Windows Fonts behavior. macOS retains its `/Library/Fonts/` behavior.
 
 The documentation sanctuary is user-owned and intentionally deletable without affecting the GrimChain runtime:
 

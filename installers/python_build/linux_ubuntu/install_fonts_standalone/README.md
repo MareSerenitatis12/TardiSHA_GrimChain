@@ -1,14 +1,14 @@
 # GrimChain Fonts — Ubuntu/Debian
 
-Standalone 38-font corpus for GrimChain/TardiSHA 26.18.47.39.
+Standalone GrimChain/TardiSHA font installer.
 
 Install:
 
 ```sh
-sudo apt install ./grimchain-fonts_26.18.47.39-1_all.deb
+sudo apt install ./grimchain-fonts_26.18.47.91-1_all.deb
 ```
 
-The 38 font files are installed directly in `/usr/local/share/fonts/tardisha/`, where Ubuntu fontconfig discovers them directly. The font cache is refreshed with `fc-cache -f -v` after installation, and uninstall leaves this directory and its fonts in place.
+This package installs every file from `fonts/runtime/` directly into the system font directory `/usr/share/fonts/tardisha/`. It does not install fonts into `/usr/local/share/fonts/` and it does not use a `truetype` subdirectory. Fontconfig is refreshed after installation.
 
 Uninstall:
 
@@ -16,4 +16,4 @@ Uninstall:
 sudo apt remove grimchain-fonts
 ```
 
-Removal leaves `/usr/local/share/fonts/tardisha/` and all installed fonts in place, then refreshes the fontconfig cache. TardiSHA is not installed or removed by this package.
+Removal removes the package-owned font files from `/usr/share/fonts/tardisha/` and refreshes fontconfig. This installer does not install or remove the TardiSHA application.

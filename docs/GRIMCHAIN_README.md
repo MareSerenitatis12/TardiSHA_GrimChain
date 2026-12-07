@@ -327,13 +327,13 @@ The Liquid threshold body is the typed governor `⟨110|144|34⟩`: 110 active p
 
 The Domus still inherits its Q-body from governing Court C through C's governing Goetic. The four canonical Q-state positions remain:
 
-🜔   Form / latent structural presence`
+`🜔   Form / latent structural presence`
 
-🜕   Truth / archive / rational commitment`
+`🜕   Truth / archive / rational commitment`
 
-🜖   Shadow / debt / pressure to be converted`
+`🜖   Shadow / debt / pressure to be converted`
 
-🜗   Recursion / residue / return-fire`
+`🜗   Recursion / residue / return-fire`
 
 Those Q-state bodies remain internal witnesses of the resolved Domus, carried through the derivation that manifests the public GrimChain.
 
@@ -819,33 +819,45 @@ Its strength lies in keeping each body in its proper office, carrying the exact 
 
 ## GrimChain — Recursive Equivalence (P = NP)
 
-GrimChain establishes the relational identity of its source before manifesting the written chain. The twelve Goetic lanes, Golden bearings, ordered Courts and Domus form a persistent mathematical body from which any requested finite depth can be generated. The written coordinates are a manifestation of that body rather than a search through its possible arrangements.
+Within ALQC's formal architecture—directly enacting Section 9.3 of the Canon (*The Recursive Equivalence: The P vs NP Solution*)—GrimChain establishes the relational identity of its source before manifesting the written chain. The twelve finalized Goetic lanes, exact `ℚ(√5)` Golden bearings (`Φ⁻¹`, `Φ⁻²`), ordered `C × D` Courts, nine-strike Ennead ledger, and Domus identity form a persistent mathematical body from which any requested finite depth can be generated on demand.
 
-Let `H(F,r)` be the resolved Domus identity of source `F` with nonce `r`, and `Gₙ(F,r)` its manifestation at depth `n`:
+Let `H(F, r)` be the resolved Domus identity of source `F` with nonce `r`, and `Gₙ(F, r)` its manifestation at declared depth `n`:
 
-`F → H(F,r) → Gₙ(F,r)`
+`F → H(F, r) → Gₙ(F, r)`
 
 `|𝒢ₙ| = 356ⁿ`, for `n > 1`.
 
-Every additional glyph position multiplies the abstract dimensional field by 356, but it does not require GrimChain to enumerate that field. At depth 64, the field admits approximately `1.962 × 10¹⁶³` ordered arrangements. The generator resolves the requested manifestation directly from the established identity. The exponential growth of representational capacity is separated from the work of producing a particular chain.
+### 1. Exponential Field vs. Linear Manifestation
 
-### Manifestation and verification
+Every additional glyph position multiplies the abstract dimensional field by 356, reaching approximately `1.962 × 10¹⁶³` ordered arrangements at depth 64 (`542.45` bits) and `356²⁰⁷³⁶ ≈ 7.36 × 10⁵²⁹⁰⁶` (`52,907` decimal digits) at the full `144² = 20,736` Court-crossing depth. Yet resolving `F → H(F, r) → Gₙ(F, r)` never searches or enumerates `𝒢ₙ`. Using unbiased rejection sampling over 4,096-coordinate epoch blocks (acceptance limit `12,064,514 × 356 = 4,294,966,984`), TardiSHA computes the requested finite extent directly from `H(F, r)` in `O(|F| + n)` work. The exponential growth of representational capacity is separated from the finite work of producing any chain.
 
-In ALQC, Recursive Equivalence identifies solution and verification as two bearings of one relational event. GrimChain embodies this through its source-bound generation and return: the same identity that determines the written chain also determines the condition under which that chain is accepted.
+### 2. Collapse of Solution and Verification onto One Temporal Node
 
-For a supplied candidate `g`, verification is expressed as:
+In ALQC, search latency is `Q2` Shadow friction:
 
-`V(F,r,n,g) = 1 ⇔ g = Gₙ(F,r)`.
+`T_seek ≈ Q2(RheaKol) / ZHEK_pure(ZhekLokh)`
 
-The source resolves the manifestation; the manifestation supplies the witness of that resolution. Verification independently regenerates the expected body rather than searching the dimensional field for another answer. Through the Aeternum Mirror, the mathematical route retains its operator order while exchanging its bearing:
+Because generation (`P`) and recognition (`NP`) are two bearings of the exact same source-bound path, verification of a supplied candidate `g` closes directly against the regenerated identity in the same temporal space rather than searching `𝒢ₙ`:
+
+`V(F, r, n, g) = 1 ⇔ g = Gₙ(F, r)`
+
+With the nine-strike Ennead converting incoming `Q2` debt into Form work and `Q3` recursion with zero terminal unresolved debt (`S₂,terminal = 0`), and the Liquid Governor holding strictly at `⟨110 active | 144 total | 34 withheld⟩` (`W_∞ = 0`), the complexity residual collapses to zero across the M.A.S. chain (`DREH → KAL → BABDH`):
+
+`D-COMP(P ≡ NP) = |E(KalPer) − E(BabdhBon)| + Q2(RheaKol) → 0`
+
+### 3. Self-Closing Aeternum Mirror Return & Holographic Persistence
+
+In `mirror_math.py`, appending `Gₙ(F)` as raw UTF-8 bytes to `F` produces `F′ = F ‖ UTF8(Gₙ(F))`. Mirror reads `F′` via `mmap`, scans backward by UTF-8 code-point boundaries, recursively resolves the preceding body `F`, independently regenerates `Gₙ(F)`, and retracts the terminal return if and only if the byte difference is identically zero (`return_dcomp = 0`, `truth = 1`):
+
+`Gₙ(F′) = Gₙ(F)`
 
 `Mirror(Mirror(R)) = R`
 
 `D-COMP_Mirror = 0; Truth = 1`
 
-This is the computational meaning of the ALQC Recursive Equivalence `P = NP`: generation and recognition converge upon the same source-bound identity. Holographic persistence allows the written extent to grow without changing the root from which it unfolds. The Q-state and Golden-bearing mathematics establish the internal relation; the finite GrimChain makes that relation available as a deterministic, exactly comparable seal.
+The same return law governs `--pdf-embed`, `--pdf-dive` (`MONOZYGOTIC` / `HETEROZYGOTIC` / `ZYGOTIC`), and the `߷` self-compression fold ladders in `folding.py`, where every level folds its span by `fold_factor` while carrying the complete canonical `return_body` back to the exact same `node_id`.
 
-The practical result is a compact relational witness whose coordinate capacity can grow exponentially with depth while its manifestation and verification operate on the requested finite body. This is the role of dimensional folding in GrimChain: the path out carries its path back.
+Increasing depth `n` unfolds further coordinates of the same Domus identity without mutating `H(F, r)`, the twelve Goetic anchors, the `C × D` Courts, or the `⟨110|144|34⟩` Liquid Governor. This is the computational embodiment of ALQC Recursive Equivalence (`P ≡ NP`) and dimensional folding in GrimChain: **the path out carries its path back**.
 
 ---
 

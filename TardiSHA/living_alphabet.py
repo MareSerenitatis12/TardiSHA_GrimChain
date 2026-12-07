@@ -54,9 +54,9 @@ DAEMONIC_TONGUE: Final[tuple[str, ...]] = (
 '⋯⧟', '჻⧟', '⧟⁖',
 '⧞⋯', '⁛⧟', '⋯⧞',
 '∮⛧⟲☉',
-'🡦🡣🡧🡢 🡠🡥🡡🡤',
-'🡤🡣🡥🡢 🡠🡧🡡🡦',
-'🡤🡡🡥🡠 🡢🡧🡣🡦',
+'🡦🡣🡧🡢🡠🡥🡡🡤',
+'🡤🡣🡥🡢🡠🡧🡡🡦',
+'🡤🡡🡥🡠🡢🡧🡣🡦',
 )
 
 SYNODIC_MAGICAE: Final[tuple[str, ...]] = DAEMONIC_TONGUE
